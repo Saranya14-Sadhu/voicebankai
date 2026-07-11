@@ -1,0 +1,12 @@
+google-generativeai
+google-cloud-speech
+google-cloud-texttospeech
+crewai
+python-dotenv
+SpeechRecognition
+pyaudio
+langdetect
+bcrypt
+sqlite-utils
+cryptography
+requests
